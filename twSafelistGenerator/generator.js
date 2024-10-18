@@ -51,5 +51,4 @@ module.exports = theme => patterns => {
         .map(expandTokens(theme))  // [[["text"], ["gray-100", "gray-200",…]], …]
         .map(cartesian)            // [[["text", "gray-100"], ["text", "gray-200"], …], …]
         .flatMap(mapToClasses)     // ["text-gray-100", "text-gray-200",…]
-}
-    
+};
